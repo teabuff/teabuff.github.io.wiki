@@ -8,7 +8,7 @@ This blog is to write simple and clear solutions to programming problems. Below 
 
 ### LeetCode Problems
 
-1. Median of Two Sorted Array
+1. [Median of Two Sorted Array](https://github.com/zjiang91/zjiang91.github.io/issues/1)
 
 ### Big Data Application
 
